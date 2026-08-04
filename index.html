@@ -11,7 +11,7 @@
     />
     <meta
       name="keywords"
-      content="raylib, programming, html5, C, C++, library, learn, games, videogames"
+      content="raylib, programming, examples, html5, C, C++, library, learn, games, videogames"
     />
     <meta name="viewport" content="width=device-width" />
 
@@ -54,9 +54,12 @@
       }
 
       #header {
+        display: none;
+        /*
         width: 100%;
         height: 80px;
         background-color: #888;
+        */
       }
 
       #logo {
@@ -168,6 +171,8 @@
       }
 
       #output {
+        display: none;
+        /*
         border-left: 0 none;
         border-right: 0px none;
         border-bottom: 0 none;
@@ -182,6 +187,7 @@
         color: #25ae26;
         font-family: "Lucida Console", Monaco, monospace;
         outline: 0;
+        */
       }
 
       input[type="button"] {
@@ -251,9 +257,9 @@
     <textarea id="output" rows="8"></textarea>
 
     <script src="https://cdn.jsdelivr.net/gh/eligrey/FileSaver.js/dist/FileSaver.min.js"></script>
-    /*
+
     <script>
-      function saveFileFromMEMFSToDisk(memoryFSname, localFSname) { 
+      function saveFileFromMEMFSToDisk(memoryFSname, localFSname) {
         var isSafari = false; // Not needed, filesaver.js has a nice implementation
         var data = FS.readFile(memoryFSname);
         var blob;
@@ -267,7 +273,7 @@
         saveAs(blob, localFSname);
       }
     </script>
-    
+
     <script>
       var statusElement = document.querySelector("#status");
       var progressElement = document.querySelector("#progress");
@@ -407,6 +413,6 @@
       });
     </script>
 
-    <script src="game.js" async></script>
+    <script src="index.js" async></script>
   </body>
 </html>
